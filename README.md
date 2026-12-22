@@ -29,3 +29,6 @@ Open `Novagen_Project.ipynb` in Google Colab, upload `novagen_dataset.csv` from 
 
 ## Tools
 Python, pandas, scikit-learn, Matplotlib, Seaborn
+
+## License
+The MIT license covers the code and write-up only. The dataset was provided as course material.
