@@ -25,7 +25,7 @@ Predicts whether a person is healthy or unhealthy from health and lifestyle data
 - The model has not been tested on data from another source.
 
 ## How to run
-The dataset is not included in this repo. With a copy of `novagen_dataset.csv`, open `Novagen_Project.ipynb` in Google Colab, upload the CSV to `/content`, then choose **Runtime → Run all**.
+Open `Novagen_Project.ipynb` in Google Colab, upload `novagen_dataset.csv` from this repo to `/content`, then choose **Runtime → Run all**.
 
 ## Tools
 Python, pandas, scikit-learn, Matplotlib, Seaborn
